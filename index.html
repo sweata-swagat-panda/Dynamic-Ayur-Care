@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dynamic Ayur Care - Experience authentic Ayurvedic healing with Dr. Lilima Dash in Berhampur. Specializing in Panchakarma and traditional treatments.">
+    <title>Dynamic Ayur Care - Authentic Ayurvedic Healing | Dr. Lilima Dash</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h2>Dynamic Ayur Care</h2>
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#treatments">Treatments</a></li>
+                <li><a href="#panchakarma">Panchakarma</a></li>
+                <li><a href="#doctor">About Doctor</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-cta">
+                <button class="cta-button" onclick="openBookingModal()">Book Appointment</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-headline">Experience Authentic Healing at Dynamic Ayur Care</h1>
+                    <p class="hero-tagline">COMMITTED TO INCREDIBLE HEALTH</p>
+                    <p class="hero-description">Traditional Ayurvedic treatments with modern care, led by expert practitioner Dr. Lilima Dash</p>
+                    <button class="cta-button cta-primary" onclick="openBookingModal()">Book Your Consultation</button>
+                </div>
+                <div class="hero-image">
+                    <div class="doctor-highlight">
+                        <img src="doctor-photo.jpg" alt="Dr. Lilima Dash - Consultant of Indian Medicine and Panchakarma Treatment" loading="eager">
+                        <div class="doctor-name-badge">
+                            <h3>Dr. Lilima Dash</h3>
+                            <p>Consultant of Indian Medicine & Panchakarma Treatment</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Treatment Showcase Section -->
+        <section class="treatments-section" id="treatments">
+            <div class="section-container">
+                <h2 class="section-title">Our Ayurvedic Treatments</h2>
+                <p class="section-subtitle">Discover 40+ authentic healing therapies tailored to your wellness needs</p>
+                
+                <div class="treatments-grid" id="treatments-grid">
+                    <!-- Treatment cards will be dynamically generated -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Panchakarma Timeline Section -->
+        <section class="panchakarma-section" id="panchakarma">
+            <div class="section-container">
+                <h2 class="section-title">The Panchakarma Journey</h2>
+                <p class="section-subtitle">A comprehensive detoxification process in three transformative stages</p>
+                
+                <div class="timeline-container">
+                    <div class="timeline-step" data-step="1" tabindex="0" role="button" aria-label="Purvakarma - Preparation phase">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>Purvakarma (Preparation)</h3>
+                            <p class="step-duration">3-7 days</p>
+                            <p class="step-description">Preparatory procedures to loosen toxins and prepare the body for deep cleansing</p>
+                            <ul class="step-treatments">
+                                <li>Snehana (Oleation Therapy)</li>
+                                <li>Swedana (Sudation Therapy)</li>
+                            </ul>
+                            <div class="step-benefits">
+                                <strong>Benefits:</strong> Loosens toxins, prepares body for detoxification
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-step" data-step="2" tabindex="0" role="button" aria-label="Pradhanakarma - Main treatment phase">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>Pradhanakarma (Main Treatment)</h3>
+                            <p class="step-duration">5-7 days</p>
+                            <p class="step-description">Primary detoxification procedures to eliminate toxins and restore balance</p>
+                            <ul class="step-treatments">
+                                <li>Vamana (Therapeutic Emesis)</li>
+                                <li>Virechana (Purgation)</li>
+                                <li>Basti (Medicated Enema)</li>
+                                <li>Nasya (Nasal Administration)</li>
+                                <li>Raktamokshana (Bloodletting)</li>
+                            </ul>
+                            <div class="step-benefits">
+                                <strong>Benefits:</strong> Eliminates deep-seated toxins, restores dosha balance
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-step" data-step="3" tabindex="0" role="button" aria-label="Paschatkarma - Post-treatment phase">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>Paschatkarma (Post-Treatment)</h3>
+                            <p class="step-duration">7-14 days</p>
+                            <p class="step-description">Rejuvenation and restoration phase to rebuild strength and maintain results</p>
+                            <ul class="step-treatments">
+                                <li>Samsarjana Krama (Dietary Regimen)</li>
+                                <li>Rasayana (Rejuvenation Therapy)</li>
+                            </ul>
+                            <div class="step-benefits">
+                                <strong>Benefits:</strong> Rebuilds strength, maintains treatment results
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Doctor Profile Section -->
+        <section class="doctor-profile" id="doctor">
+            <div class="section-container">
+                <div class="doctor-profile-content">
+                    <div class="doctor-profile-image">
+                        <img src="doctor-photo.jpg" alt="Dr. Lilima Dash in professional setting" loading="lazy">
+                    </div>
+                    <div class="doctor-profile-text">
+                        <h2 class="section-title">Meet the Expert</h2>
+                        <h3 class="doctor-name">Dr. Lilima Dash</h3>
+                        <p class="doctor-credentials">Consultant of Indian Medicine & Panchakarma Treatment</p>
+                        
+                        <div class="doctor-expertise">
+                            <h4>Expertise</h4>
+                            <p>With years of dedicated practice in Ayurvedic medicine, Dr. Lilima Dash brings deep knowledge of traditional healing methods combined with a compassionate approach to patient care. Specializing in Panchakarma detoxification and chronic disease management through Ayurvedic principles.</p>
+                        </div>
+
+                        <div class="doctor-philosophy">
+                            <h4>Treatment Philosophy</h4>
+                            <p>"True healing comes from understanding the root cause and treating the whole person - body, mind, and spirit. At Dynamic Ayur Care, we honor ancient Ayurvedic wisdom while providing personalized care that fits modern lifestyles."</p>
+                        </div>
+
+                        <div class="doctor-specializations">
+                            <h4>Specializations</h4>
+                            <ul>
+                                <li>Panchakarma Detoxification</li>
+                                <li>Chronic Pain Management</li>
+                                <li>Digestive Disorders</li>
+                                <li>Stress & Anxiety Relief</li>
+                                <li>Women's Health</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials-section" id="testimonials">
+            <div class="section-container">
+                <h2 class="section-title">Patient Success Stories</h2>
+                <p class="section-subtitle">Hear from those who have experienced healing at Dynamic Ayur Care</p>
+                
+                <div class="testimonial-slider">
+                    <button class="slider-control prev" aria-label="Previous testimonial">‹</button>
+                    <div class="testimonial-track" id="testimonial-track">
+                        <!-- Testimonials will be dynamically generated -->
+                    </div>
+                    <button class="slider-control next" aria-label="Next testimonial">›</button>
+                </div>
+                <div class="slider-dots" id="slider-dots"></div>
+            </div>
+        </section>
+
+        <!-- Clinic Gallery Section -->
+        <section class="gallery-section">
+            <div class="section-container">
+                <h2 class="section-title">Our Healing Space</h2>
+                <p class="section-subtitle">A tranquil environment designed for your wellness journey</p>
+                
+                <div class="gallery-grid">
+                    <figure class="gallery-item">
+                        <img src="clinic-poster.jpg" alt="Dynamic Ayur Care clinic poster showing treatments and services" loading="lazy">
+                        <figcaption>Our Comprehensive Treatment Offerings</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Footer Section -->
+        <section class="contact-section" id="contact">
+            <div class="section-container">
+                <h2 class="section-title">Get in Touch</h2>
+                <p class="section-subtitle">Begin your healing journey today</p>
+                
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <h4>Location</h4>
+                            <p>Opp. SBI Lochapada Branch<br>Berhampur-760001</p>
+                        </div>
+                        <div class="contact-item">
+                            <h4>Phone</h4>
+                            <p><a href="tel:7381572954">7381572954</a></p>
+                        </div>
+                        <div class="contact-item">
+                            <h4>Email</h4>
+                            <p><a href="mailto:lilimadash67@gmail.com">lilimadash67@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-cta">
+                        <button class="cta-button cta-large" onclick="openBookingModal()">Book Appointment</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Dynamic Ayur Care. All rights reserved.</p>
+            <p>Committed to Incredible Health</p>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div class="modal" id="booking-modal" role="dialog" aria-labelledby="modal-title" aria-modal="true">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeBookingModal()" aria-label="Close booking modal">&times;</button>
+            <h3 id="modal-title">Book Your Appointment</h3>
+            <p>Choose your preferred method to connect with us:</p>
+            <div class="booking-options">
+                <a href="tel:7381572954" class="booking-option">
+                    <span class="booking-icon">📞</span>
+                    <span>Call Now</span>
+                    <span class="booking-detail">7381572954</span>
+                </a>
+                <a href="mailto:lilimadash67@gmail.com?subject=Appointment Request" class="booking-option">
+                    <span class="booking-icon">✉️</span>
+                    <span>Send Email</span>
+                    <span class="booking-detail">lilimadash67@gmail.com</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
